@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">album copa</string>
+    <string name="title_activity_main">album copa</string>
+    <string name="package_name">com.album.copa</string>
+    <string name="custom_url_scheme">com.album.copa</string>
+</resources>

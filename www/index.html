@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+
+<meta charset="UTF-8" />
+
+<meta
+  name="viewport"
+  content="width=device-width, initial-scale=1.0, maximum-scale=1.0"
+/>
+
+<title>Álbum Copa 2026</title>
+
+<link rel="stylesheet" href="style.css" />
+
+</head>
+
+<body>
+
+<div id="menuPage" class="page active">
+
+  <h1>Álbum Copa 2026</h1>
+
+  <div class="progress-container">
+
+    <div class="progress-label">
+      Progresso Total
+    </div>
+
+    <div class="progress-bar">
+      <div
+        class="progress-fill"
+        id="globalBar"
+      ></div>
+    </div>
+
+    <div
+      class="progress-text"
+      id="globalText"
+    >
+      0 / 0
+    </div>
+
+  </div>
+
+  <button
+    class="btn btn-fcw"
+    onclick="abrir('FCW')"
+  >
+    FWC - Figurinhas Cromadas
+  </button>
+
+  <div id="menu"></div>
+
+  <button
+    class="btn btn-coca"
+    onclick="abrir('COCA')"
+  >
+    Coca Cola
+  </button>
+
+</div>
+
+<div id="albumPage" class="page">
+
+  <h1 id="titulo"></h1>
+
+  <div class="progress-container">
+
+    <div class="progress-label">
+      Progresso da Seleção
+    </div>
+
+    <div class="progress-bar">
+
+      <div
+        class="progress-fill"
+        id="teamBar"
+      ></div>
+
+    </div>
+
+    <div
+      class="progress-text"
+      id="teamText"
+    >
+      0 / 0
+    </div>
+
+  </div>
+
+  <button
+    class="btn"
+    onclick="voltar()"
+  >
+    ⬅ Voltar
+  </button>
+
+  <table>
+
+    <thead>
+
+      <tr>
+        <th>Figurinha</th>
+        <th>Tenho</th>
+      </tr>
+
+    </thead>
+
+    <tbody id="tabela"></tbody>
+
+  </table>
+
+</div>
+
+<div class="dev">
+  Desenvolvido por Asenate Protti
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
